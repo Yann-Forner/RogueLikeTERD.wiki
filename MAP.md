@@ -1,5 +1,7 @@
 ## SALLES 
 
+_Régénère partiellement la vie et du mana lors d'un changement de salle_
+
 ### Salle basique
 Monstre normaux 
 
