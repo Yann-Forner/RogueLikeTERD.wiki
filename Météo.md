@@ -42,3 +42,8 @@ Dans une salle "chaude" du brouillard apparaîtra.
 - Pénalité d'énergie lors du déplacement
 - Méditation impossible
 
+
+## Interactions générales avec la météo
+
+- Le marchand change de type en fonction de la météo (dans une salle froide il devient un vendeur nordique s'il se met à neiger).
+
