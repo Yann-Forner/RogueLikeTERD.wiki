@@ -1,4 +1,4 @@
-## ARMES 
+## ARMES de base
 <table style="width: 280px;">
 <tbody>
 <tr>
