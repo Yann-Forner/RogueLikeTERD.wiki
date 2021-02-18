@@ -5,8 +5,8 @@
 <td style="width: 43px;">&nbsp;</td>
 <td style="width: 81px;">&nbsp;dommages</td>
 <td style="width: 47px;">port&eacute;e</td>
-<td style="width: 78px;">Maniabilit&eacute;&nbsp;</td>
-<td style="width: 78px;">Somme</td>
+<td style="width: 78px;">maniabilit&eacute;&nbsp;</td>
+<td style="width: 78px;">somme</td>
 </tr>
 <tr>
 <td style="width: 43px;">poings</td>
@@ -16,7 +16,7 @@
 <td style="width: 78px;">14</td>
 </tr>
 <tr>
-<td style="width: 43px;">Familier</td>
+<td style="width: 43px;">familier</td>
 <td style="width: 81px;">2</td>
 <td style="width: 47px;">4</td>
 <td style="width: 78px;">7/10</td>
