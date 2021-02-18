@@ -30,26 +30,26 @@
 <td style="width: 78px;">15</td>
 </tr>
 <tr>
-<td style="width: 43px;">&nbsp;arc</td>
+<td style="width: 43px;">arc</td>
 <td style="width: 81px;">3</td>
 <td style="width: 47px;">5</td>
 <td style="width: 78px;">6/10</td>
 <td style="width: 78px;">14</td>
 </tr>
 <tr>
-<td style="width: 43px;">&nbsp;lance</td>
+<td style="width: 43px;">lance</td>
 <td style="width: 81px;">4</td>
 <td style="width: 47px;">2</td>
 <td style="width: 78px;">8/10</td>
 <td style="width: 78px;">14</td>
 </tr>
 <tr>
-<td style="width: 43px;">&nbsp;baton</td>
-<td style="width: 81px;">2&nbsp;</td>
+<td style="width: 43px;">baton</td>
+<td style="width: 81px;">2</td>
 <td style="width: 47px;">
-<p>3&nbsp;</p>
+3
 </td>
-<td style="width: 78px;">&nbsp;8/10</td>
+<td style="width: 78px;">8/10</td>
 <td style="width: 78px;">13</td>
 </tr>
 </tbody>
