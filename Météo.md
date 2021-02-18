@@ -39,6 +39,6 @@ Dans une salle "chaude" du brouillard apparaîtra.
 - Vitesse - - 
 - Energie - 
 - Les coffres sont cachés sous la neige (compétence pour les trouver) 
-- Pénalités d'énergie lors du déplacement
+- Pénalité d'énergie lors du déplacement
 - Méditation impossible
 
