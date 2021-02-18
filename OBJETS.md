@@ -56,3 +56,21 @@
 </table>
 <p>&nbsp;</p>
 <!-- DivTable.com -->
+
+## Consommables
+
+Nourriture (steak , patate , etc). la nourriture donne aussi de la vie mais très peu.
+
+Potions : 
+- vie
+- mana/endurance
+- force
+- agilité
+
+
+Objets :
+
+
+Artéfacts :
+
+
