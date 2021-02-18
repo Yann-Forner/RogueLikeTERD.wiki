@@ -24,9 +24,9 @@
 </tr>
 <tr>
 <td style="width: 43px;">&eacute;p&eacute;e&nbsp;</td>
-<td style="width: 81px;">&nbsp;5</td>
-<td style="width: 47px;">&nbsp;1</td>
-<td style="width: 78px;">9/10&nbsp;</td>
+<td style="width: 81px;">5</td>
+<td style="width: 47px;">1</td>
+<td style="width: 78px;">9/10</td>
 <td style="width: 78px;">15</td>
 </tr>
 <tr>
