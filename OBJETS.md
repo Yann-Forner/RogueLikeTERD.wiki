@@ -72,5 +72,8 @@ Objets :
 
 
 Artéfacts :
-
+- Lors d'un changement de salle, on gagne de l'or
+- Lors d'un changement de salle, on gagne de la vie supplémentaire
+- Révèle toute les zones inconnue
+- Diminue les couts en mana/endurance des sorts
 
